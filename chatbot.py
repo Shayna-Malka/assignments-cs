@@ -8,11 +8,10 @@ def generate_response(user_prompt):
   )
   return response.message.content
 
-
 llma = gr.Interface(  
   fn=generate_response,
-  inputs=gr.Textbox(label='text', lines=3),
-  outputs='text',
+  inputs=gr.Textbox(label='Prompt', lines=3),
+  outputs=gr.Textbox(label="Response", lines =5),
   title="Chat with Chatbot!",
   )
 
